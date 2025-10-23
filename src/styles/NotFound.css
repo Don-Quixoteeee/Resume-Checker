@@ -1,0 +1,32 @@
+
+.notfound-page {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 70vh;
+	text-align: center;
+}
+.notfound-page h1 {
+	font-size: 5rem;
+	color: var(--primary-dark);
+	margin-bottom: 1rem;
+}
+.notfound-page p {
+	color: var(--muted);
+	font-size: 1.3rem;
+	margin-bottom: 2rem;
+}
+.notfound-page .back-home {
+	background: var(--primary);
+	color: #fff;
+	padding: 0.7em 2em;
+	border-radius: var(--radius);
+	text-decoration: none;
+	font-weight: 600;
+	box-shadow: var(--shadow);
+	transition: background 0.2s;
+}
+.notfound-page .back-home:hover {
+	background: var(--primary-dark);
+}

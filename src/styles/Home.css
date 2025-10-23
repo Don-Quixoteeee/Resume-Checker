@@ -1,0 +1,40 @@
+
+.home-page .hero {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-height: 60vh;
+	background: linear-gradient(120deg, var(--primary) 0%, var(--primary-dark) 100%);
+	color: #fff;
+	border-radius: var(--radius);
+	box-shadow: var(--shadow);
+	padding: 3rem 1.5rem;
+}
+
+.home-page h1 {
+	font-size: 2.5rem;
+	margin-bottom: 1rem;
+	color: #fff;
+}
+
+.home-page .muted {
+	color: #e0e7ef;
+	margin-bottom: 2rem;
+}
+
+.home-page .cta-btn {
+	background: var(--accent);
+	color: #fff;
+	padding: 0.9em 2em;
+	border-radius: var(--radius);
+	font-size: 1.2rem;
+	font-weight: 600;
+	text-decoration: none;
+	box-shadow: var(--shadow);
+	transition: background 0.2s, transform 0.2s;
+}
+.home-page .cta-btn:hover {
+	background: #ffb366;
+	transform: translateY(-2px) scale(1.04);
+}
