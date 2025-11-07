@@ -1,7 +1,8 @@
-import * as pdfjsLib from 'pdfjs-dist';
 
-// Set worker path for PDF.js
-pdfjsLib.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.js`;
+import * as pdfjsLib from 'pdfjs-dist/build/pdf';
+
+// Set workerSrc to the worker file in public directory (Vite-compatible)
+pdfjsLib.GlobalWorkerOptions.workerSrc = '/pdf.worker.js';
 
 export const extractTextFromFile = async (file) => {
   if (!file) {

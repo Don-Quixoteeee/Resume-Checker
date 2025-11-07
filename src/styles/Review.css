@@ -18,26 +18,14 @@
 	color: var(--primary-dark);
 	margin-bottom: 0.7rem;
 }
-.review-summary .feedback-content {
+.review-summary ul {
+	padding-left: 1.5rem;
+}
+.review-summary li {
+	margin-bottom: 0.7rem;
 	color: var(--muted);
 	font-size: 1.1rem;
-	line-height: 1.6;
-	white-space: pre-wrap;
-}
-
-.loading {
-	text-align: center;
-	padding: 2rem;
-	color: var(--primary);
-}
-
-.error {
-	background-color: #fee;
-	border: 1px solid #faa;
-	color: #900;
-	padding: 1rem;
-	border-radius: var(--radius);
-	margin-bottom: 2rem;
+	list-style: disc inside;
 }
 .review-page .to-dashboard {
 	display: inline-block;
